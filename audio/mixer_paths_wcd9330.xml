@@ -997,6 +997,11 @@
         <ctl name="HP Switch" value="1" />
     </path>
 
+	<path name="headphones">
+        <path name="ear" />
+    </path>
+
+
     <path name="spk-ear">
         <ctl name="Stereo DAC MIXL DAC L1 Switch" value="1"/>
         <ctl name="Stereo DAC MIXR DAC R1 Switch" value="1"/>
@@ -1014,6 +1019,11 @@
         <ctl name="HPO R Playback Switch" value="1"/>
         <ctl name="HP Switch" value="1" />
     </path>
+
+	<path name="speaker-and-headphones">
+   		 <path name="spk-ear" />
+	</path>
+
 
     <!-- TX part -->
     <path name="main-mic">
