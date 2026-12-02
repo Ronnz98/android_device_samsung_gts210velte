@@ -48,17 +48,15 @@
     <modules>
         <!-- Primary Audio HAL -->
         <module name="primary" halVersion="7.0">
-          <attachedDevices>
-              <item>Earpiece</item>
-              <item>Speaker</item>
-              <item>Telephony_Tx</item>
-              <item>Built-In_Mic</item>
-              <item>Built-In_Back_Mic</item>
-              <item>FM_Tuner</item>
-              <item>Telephony_Rx</item>
-              <item>Wired Headset</item>
-              <item>Wired Headphones</item>
-          </attachedDevices>
+            <attachedDevices>
+                <item>Earpiece</item>
+                <item>Speaker</item>
+                <item>Telephony_Tx</item>
+                <item>Built-In_Mic</item>
+                <item>Built-In_Back_Mic</item>
+                <item>FM_Tuner</item>
+                <item>Telephony_Rx</item>
+            </attachedDevices>
             <defaultOutputDevice>Speaker</defaultOutputDevice>
             <mixPorts>
                 <mixPort name="primary output" role="source" flags="AUDIO_OUTPUT_FLAG_FAST|AUDIO_OUTPUT_FLAG_PRIMARY">
