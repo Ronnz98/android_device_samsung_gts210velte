@@ -41,7 +41,8 @@ PRODUCT_PACKAGES += \
 # Radio
 PRODUCT_PACKAGES += \
     librmnetctl \
-    libshims_rild_socket
+    libshims_rild_socket \
+    rild
 
 # Display
 SF_PRIMARY_DISPLAY_ORIENTATION := 270
