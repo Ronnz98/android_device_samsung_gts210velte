@@ -31,10 +31,11 @@ service qmuxd /vendor/bin/qmuxd
     class main
     user radio
     group radio audio bluetooth gps oem_2950 wakelock
-    writepid /dev/cpuset/system-background/tasks
+    task_profiles ProcessCapacityLow
 
 service netmgrd /vendor/bin/netmgrd
     class main
     user radio
     group radio net_admin net_raw wakelock
-    writepid /dev/cpuset/system-background/tasks
+    task_profiles ProcessCapacityLow
+
