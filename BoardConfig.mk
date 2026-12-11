@@ -25,7 +25,11 @@ TARGET_OTA_ASSERT_DEVICE := gts210velte
 DEVICE_MANIFEST_FILE += $(DEVICE_PATH)/manifest.xml
 
 # Kernel
-TARGET_KERNEL_CONFIG := gts210velte_defconfig
+TARGET_KERNEL_CONFIG := \
+    gki_defconfig \
+    gts210velte_gki.fragment \
+    gts210velte_bringup_trim.fragment
+TARGET_KERNEL_DTB := qcom/msm8976-samsung-gts210velte.dtb
 
 # Properties
 TARGET_SYSTEM_PROP += $(DEVICE_PATH)/system.prop
