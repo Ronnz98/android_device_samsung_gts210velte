@@ -40,14 +40,9 @@ PRODUCT_PACKAGES += \
 
 # Radio
 PRODUCT_PACKAGES += \
-    android.hardware.radio-service.compat \
     librmnetctl \
     libshims_rild_socket \
     rild
-
-# Memory Optimizations
-PRODUCT_PACKAGES += \
-    RemovePackages
 
 # Display
 SF_PRIMARY_DISPLAY_ORIENTATION := 270
