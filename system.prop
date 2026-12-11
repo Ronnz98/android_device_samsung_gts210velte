@@ -12,7 +12,8 @@ ro.qualcomm.bluetooth.pbap=true
 ro.bluetooth.emb_wp_mode=false
 
 # Display
-ro.surface_flinger.primary_display_orientation=270
+ro.surface_flinger.primary_display_orientation=ORIENTATION_270
+ro.minui.default_touch_rotation=ROTATION_RIGHT
 
 # Radio
 persist.data.netmgrd.qos.enable=true
